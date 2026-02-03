@@ -1,0 +1,5 @@
+{
+  "name": "AyurStock Pro",
+  "description": "An inventory management system for Ayurvedic pharmacies, built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
